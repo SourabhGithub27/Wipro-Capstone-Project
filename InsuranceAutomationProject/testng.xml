@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- 
+<suite name="InsuranceSuite" parallel="tests" thread-count="2">
+
+  <test name="LoginTests">
+    <classes>
+      <class name="tests.LoginTests"/>
+    </classes>
+  </test>
+
+  <test name="PolicyTests">
+    <classes>
+      <class name="tests.PolicyTests"/>
+    </classes>
+  </test>
+
+  <test name="PremiumTests">
+    <classes>
+      <class name="tests.PremiumTests"/>
+    </classes>
+  </test>
+
+  <test name="RenewalTests">
+    <classes>
+      <class name="tests.RenewalTests"/>
+    </classes>
+  </test>
+
+  <test name="ClaimsTests">
+    <classes>
+      <class name="tests.ClaimsTests"/>
+    </classes>
+  </test>
+
+  <test name="PaymentTests">
+    <classes>
+      <class name="tests.PaymentTests"/>
+    </classes>
+  </test>
+
+</suite>
+-->
+
+<suite name="InsuranceSuite" parallel="tests" thread-count="2">
+
+    <!-- Run tests on Chrome -->
+    <test name="Tests on Chrome">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.LoginTests"/>
+            <class name="tests.PolicyTests"/>
+            <class name="tests.PremiumTests"/>
+            <class name="tests.RenewalTests"/>
+            <class name="tests.ClaimsTests"/>
+            <class name="tests.PaymentTests"/>
+            <class name="tests.LogoutTests"/>
+        </classes>
+    </test>
+
+    <!-- Run tests on Firefox -->
+    <test name="Tests on Firefox">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="tests.LoginTests"/>
+            <class name="tests.PolicyTests"/>
+            <class name="tests.PremiumTests"/>
+            <class name="tests.RenewalTests"/>
+            <class name="tests.ClaimsTests"/>
+            <class name="tests.PaymentTests"/>
+            <class name="tests.LogoutTests"/>
+        </classes>
+    </test>
+
+</suite>
+
